@@ -1,0 +1,54 @@
+name: ワイヤーフレーム作業台の困った点・改善
+description: 無料体験版で迷った操作や、うまく動かなかったことを教えてください。
+title: "[ワイヤーフレーム] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        報告ありがとうございます。この内容は公開されます。
+        個人情報、仕事の資料、カメラ映像、ファイル名・保存場所は書かないでください。画像の添付は不要です。
+        アプリの「困った点を報告」で作った報告文があれば、次の欄へ貼り付けられます。
+  - type: textarea
+    id: app-report
+    attributes:
+      label: アプリで作成した報告文（任意）
+      description: 貼り付けた場合、下の欄は足りない情報だけでかまいません。
+  - type: textarea
+    id: symptom
+    attributes:
+      label: 何が起きましたか
+      description: 報告文を貼り付けた場合は「報告文に記載」と書けます。
+      placeholder: 例：片手でつまんで回そうとしたら、意図せず拡大した
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: どうなってほしかったですか
+      placeholder: 例：向きだけを変えたかった
+  - type: textarea
+    id: steps
+    attributes:
+      label: そのときの操作・もう一度起こす手順
+      placeholder: 歯車を開く → カメラをオン → 片手でつまんで右へ動かす
+  - type: input
+    id: version
+    attributes:
+      label: アプリの版
+      description: 「このアプリについて」や報告画面に表示されます。不明でもかまいません。
+      placeholder: 例：0.6.0 無料体験版
+  - type: dropdown
+    id: browser
+    attributes:
+      label: ブラウザ
+      options:
+        - Chrome系
+        - Edge
+        - Firefox
+        - Safari
+        - その他・不明
+  - type: textarea
+    id: context
+    attributes:
+      label: 補足（任意）
+      description: マウスか手操作か、毎回起きるか、明るい場所かなど。個人情報は不要です。
