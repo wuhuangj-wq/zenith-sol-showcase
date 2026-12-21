@@ -2,7 +2,7 @@
 
 **[作品ページで試す](https://zenith-sol-home.adeptcart16.chatgpt.site/works/) · [配布ZIPを保存](https://github.com/wuhuangj-wq/zenith-sol-showcase/releases/tag/v1.0.0)**
 
-完成した配布物と、機能を限定したブラウザ体験版の案内です。試作中の会話AIやWindows製品は含めていません。
+完成した配布物、機能を限定したブラウザ体験版、開発中の作品の紹介です。使える範囲は各ページに記載しています。
 
 | 公開物 | できること | 使う |
 |---|---|---|
@@ -10,6 +10,7 @@
 | トジマリ ブラウザ体験版 | 見本の辞書・決まった形式を伏せ字にし、答えの札を元に戻す | [開く](https://zenith-sol-home.adeptcart16.chatgpt.site/tools/tojimari/) |
 | ゲーミング壁紙20枚 | PC用1920×1080、JPEG | [一覧・ZIP](https://zenith-sol-home.adeptcart16.chatgpt.site/works/#wallpapers) |
 | ナディー壁紙2枚 | スマホ用853×1844、PC用1672×941、PNG | [ZIP](downloads/nadi-wallpapers.zip) |
+| デジタル・ワイヤーフレーム作業台（試作紹介） | 手の動き・文字指示で3Dモデルを回転、拡大、分解 | [画面と操作を見る](projects/wireframe-bench/README.md) |
 
 ![ゲーミング壁紙の一部](images/codex-preview.jpg)
 
@@ -30,3 +31,4 @@
 ## 開発と再テストの記事
 
 [トジマリのルール処理・制限・再テストの記録](articles/tojimari-browser-redaction.md)。Zenn連携用の原稿です。Zenn上ではまだ公開していません。
+
